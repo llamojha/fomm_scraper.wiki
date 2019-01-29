@@ -1,1 +1,1 @@
-Release A.0.1
+[Releases A - commit 045fdb9](https://github.com/llamojha/fomm_scraper/commit/045fdb9f6cdc62c8ccd253005557adae00a27308) 
